@@ -1,0 +1,22 @@
+{
+  "patients": [
+    {
+      "id": "p-001",
+      "fullName": "Jessica Taylor",
+      "age": 34,
+      "gender": "Female",
+      "vitals": {
+        "heartRate": 72,
+        "bloodPressure": { "latest": { "systolic": 128, "diastolic": 82 } },
+        "weight": "62 kg"
+      },
+      "bloodPressureHistory": [
+        { "year": 2019, "systolic": 132, "diastolic": 85 },
+        { "year": 2020, "systolic": 130, "diastolic": 84 },
+        { "year": 2021, "systolic": 129, "diastolic": 83 },
+        { "year": 2022, "systolic": 127, "diastolic": 82 },
+        { "year": 2023, "systolic": 128, "diastolic": 82 }
+      ]
+    }
+  ]
+}

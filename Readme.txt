@@ -1,0 +1,15 @@
+Project Theory — Patient Health Monitoring Dashboard
+
+The Patient Health Monitoring Dashboard is a web-based application designed to present a patient’s medical data in a clear, interactive, and responsive interface. The main purpose of the system is to provide doctors, patients, or hospital staff with a convenient way to view and update patient vitals such as heart rate, blood pressure, and weight. The dashboard ensures that all information is visually represented and easily understandable, promoting data-driven health oversight.
+
+This dashboard has a modern and clean User Interface built using HTML5, CSS3, and JavaScript. It retrieves patient data from a local JSON file named mock-patient.json, which simulates real-world medical database records. When the application loads, the data is automatically fetched and displayed inside the UI. The patient profile section shows the patient’s name, age, gender, and profile image, giving a personalized view. Three stat cards highlight the most essential vitals — Heart Rate, Blood Pressure, and Weight — making the user quickly aware of the patient’s current health condition.
+
+A major highlight of the project is the interactive Blood Pressure History Chart, implemented using the Chart.js library. The chart shows the systolic and diastolic blood pressure readings for multiple years, allowing users to track health trends over time. When new data is added, the chart updates automatically, ensuring real-time visual feedback.
+
+The system also includes an Edit Vitals modal form, where users can input new values for patient vitals. Once submitted, the dashboard updates instantly. To ensure that values remain saved even after page refresh, the project uses localStorage technology — enabling local persistence without needing a backend or server. This allows the system to behave like a real-life medical dashboard while still being fully offline.
+
+The sidebar contains multiple page options like Overview, Appointments, Patients, Reports, and Settings. The “Overview” section is currently active and functional, while other sections serve as placeholders for future development. Clicking the different tabs switches the visible content, simulating a multi-page web application through single-page navigation.
+
+The application is fully responsive, adapting the layout depending on screen size. On desktops, the sidebar is always visible, charts are wide, and the layout feels spacious. On tablets, elements adjust for better readability. On mobile devices, the sidebar hides, charts scale down, and stat cards become full-width — ensuring that important medical information remains easy to view on any device.
+
+This project demonstrates strong UI development, responsive design skills, data manipulation in JavaScript, chart integration, and real-time UI updates. It can be extended further by adding database connections, authentication systems, multiple patient support, appointment scheduling, and report downloads. Overall, the Patient Health Monitoring Dashboard is an effective foundation for a professional medical information system used in hospitals, clinics, and tele-health services.

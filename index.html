@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Jessica Taylor | Patient Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="app-container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">CT</h2>
+        <nav>
+            <ul id="sidebar-tabs">
+                <li id="tab-overview" class="active">Overview</li>
+                <li id="tab-appointments">Appointments</li>
+                <li id="tab-patients">Patients</li>
+                <li id="tab-reports">Reports</li>
+                <li id="tab-settings">Settings</li>
+            </ul>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="patient-info">
+                <!-- Put avatar.jpg in same folder as index.html (or update path) -->
+                <img id="patient-avatar" src="avatar.jpg" alt="Patient avatar" onerror="this.style.display='none'">
+                <div class="details">
+                    <h1 id="patient-name">Jessica Taylor</h1>
+                    <p id="patient-details">Loading...</p>
+                </div>
+            </div>
+
+            <div class="header-actions">
+                <button id="edit-vitals-btn" class="btn">Edit Vitals</button>
+                <button class="btn">Download</button>
+            </div>
+        </header>
+
+        <!-- Pages -->
+        <section id="page-overview" class="page" style="display:block;">
+
+            <!-- Stats Cards -->
+            <section class="stats-section">
+                <div class="stat-card">
+                    <h3>Heart Rate</h3>
+                    <p id="heart-rate">-- bpm</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Blood Pressure</h3>
+                    <p id="blood-pressure">-- / --</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Weight</h3>
+                    <p id="weight">-- kg</p>
+                </div>
+            </section>
+
+            <!-- Chart -->
+            <section class="chart-section">
+                <h2>Blood Pressure (Yearly)</h2>
+                <canvas id="bpChart" aria-label="Blood pressure chart" role="img"></canvas>
+            </section>
+
+        </section>
+
+        <section id="page-appointments" class="page" style="display:none;">
+            <h2>Appointments</h2>
+            <p>No appointments (sample page).</p>
+        </section>
+
+        <section id="page-patients" class="page" style="display:none;">
+            <h2>Patients</h2>
+            <p>Patients list placeholder.</p>
+        </section>
+
+        <section id="page-reports" class="page" style="display:none;">
+            <h2>Reports</h2>
+            <p>Reports placeholder.</p>
+        </section>
+
+        <section id="page-settings" class="page" style="display:none;">
+            <h2>Settings</h2>
+            <p>Settings placeholder.</p>
+        </section>
+
+    </main>
+</div>
+
+<!-- Vitals Editor Modal (simple) -->
+<div id="vitals-modal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+        <h3>Edit Vitals</h3>
+        <form id="vitals-form">
+            <label>
+                Heart Rate (bpm)
+                <input type="number" id="input-heart" min="1" required />
+            </label>
+
+            <label>
+                Systolic (mmHg)
+                <input type="number" id="input-systolic" min="1" required />
+            </label>
+
+            <label>
+                Diastolic (mmHg)
+                <input type="number" id="input-diastolic" min="1" required />
+            </label>
+
+            <label>
+                Weight (kg)
+                <input type="text" id="input-weight" placeholder="e.g. 62 kg" required />
+            </label>
+
+            <label>
+                Year (for BP history)
+                <input type="number" id="input-year" min="1900" max="3000" value="2024" required />
+            </label>
+
+            <div class="modal-actions">
+                <button type="submit" class="btn">Save</button>
+                <button id="modal-cancel" type="button" class="btn alt">Cancel</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="chart.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
